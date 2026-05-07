@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /Resume.pdf
+
+Sitemap: https://manhducphung.vercel.app/sitemap.xml

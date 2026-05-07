@@ -1,0 +1,1314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Manh Duc Phung — Software Engineer</title>
+<meta name="description" content="Manh Duc Phung — software engineer building high-performance, user-centric apps across iOS, Flutter, and the web." />
+<meta name="theme-color" content="#0e0c09" />
+<meta name="author" content="Manh Duc Phung" />
+<meta name="keywords" content="Manh Duc Phung, software engineer, iOS developer, Flutter developer, Swift, Ole Miss, internship, portfolio" />
+<link rel="canonical" href="https://manhducphung.vercel.app/" />
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="profile" />
+<meta property="og:url" content="https://manhducphung.vercel.app/" />
+<meta property="og:title" content="Manh Duc Phung — Software Engineer" />
+<meta property="og:description" content="iOS · Flutter · Web. 5K+ downloads, $12K+ revenue, 1st-place hackathon, and a nonprofit product live in App Store review." />
+<meta property="og:image" content="https://manhducphung.vercel.app/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Manh Duc Phung — Software Engineer portfolio cover" />
+<meta property="og:site_name" content="Manh Duc Phung" />
+<meta property="og:locale" content="en_US" />
+<meta property="profile:first_name" content="Manh Duc" />
+<meta property="profile:last_name" content="Phung" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Manh Duc Phung — Software Engineer" />
+<meta name="twitter:description" content="iOS · Flutter · Web. Shipping real products to real users." />
+<meta name="twitter:image" content="https://manhducphung.vercel.app/og.jpg" />
+<meta name="twitter:image:alt" content="Manh Duc Phung — Software Engineer portfolio cover" />
+
+<!-- JSON-LD: Person schema for rich Google results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Manh Duc Phung",
+  "alternateName": "Phung Duc Manh",
+  "givenName": "Manh Duc",
+  "familyName": "Phung",
+  "jobTitle": "Software Engineer",
+  "description": "Software engineer building high-performance, user-centric apps across iOS, Flutter, and the web.",
+  "email": "phungducmanh18072005@gmail.com",
+  "image": "https://manhducphung.vercel.app/manh-avatar.jpg",
+  "url": "https://manhducphung.vercel.app/",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hayward",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Mississippi",
+      "sameAs": "https://www.olemiss.edu"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Hanoi University of Civil Engineering"
+    }
+  ],
+  "worksFor": [
+    {
+      "@type": "Organization",
+      "name": "Vajra Lotus Foundation",
+      "description": "Software Engineer & Project Director"
+    },
+    {
+      "@type": "Organization",
+      "name": "Soosky LLC",
+      "description": "iOS Developer Intern, May 2024 – Aug 2025"
+    }
+  ],
+  "knowsAbout": [
+    "Swift",
+    "Flutter",
+    "Dart",
+    "iOS Development",
+    "UIKit",
+    "Riverpod",
+    "Python",
+    "JavaScript",
+    "Supabase",
+    "Firebase",
+    "REST APIs",
+    "AWS",
+    "MySQL"
+  ],
+  "knowsLanguage": ["en", "vi"],
+  "sameAs": [
+    "https://github.com/dukmank",
+    "https://linkedin.com/in/duc-manh"
+  ],
+  "award": [
+    "1st Place — Ole Miss Hackathon",
+    "Academic Encouragement Scholarship — HUCE",
+    "Do Quoc Sam Scholarship — Top 13 Students",
+    "Excellent Student Program (CSC) — Top 11 Students"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<!-- Display: Fraunces (variable serif, italic accents) — Body: Inter Tight (variable) — Mono: JetBrains Mono -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Inter+Tight:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230e0c09'/%3E%3Ctext x='50' y='70' font-size='60' font-family='Georgia,serif' font-style='italic' fill='%23e9c891' text-anchor='middle'%3Em%3C/text%3E%3C/svg%3E" />
+<style>
+  /* ─── Reset & base ─────────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    /* warm-dark monochrome palette + single amber accent */
+    --bg:        #0e0c09;
+    --bg-soft:   #161310;
+    --surface:   rgba(245, 233, 210, 0.035);
+    --surface-2: rgba(245, 233, 210, 0.06);
+    --surface-3: rgba(245, 233, 210, 0.09);
+    --border:    rgba(245, 233, 210, 0.09);
+    --border-2:  rgba(245, 233, 210, 0.16);
+    --text:      #f2ead9;       /* warm cream, never pure white */
+    --text-2:    #a8a094;       /* warm muted */
+    --text-3:    #6e685e;
+    --accent:    #e9c891;       /* warm amber — sole accent */
+    --accent-2:  #d8a86b;
+    --accent-soft: rgba(233, 200, 145, 0.12);
+    --hairline:  rgba(245, 233, 210, 0.08);
+
+    --max: 1180px;
+    --radius: 14px;
+    --radius-lg: 22px;
+    --radius-xl: 28px;
+    --ease: cubic-bezier(.2, .8, .2, 1);
+  }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  body {
+    font-family: 'Inter Tight', system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    font-feature-settings: 'cv11', 'ss01', 'ss03';
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    letter-spacing: -0.005em;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  ::selection { background: var(--accent-soft); color: var(--text); }
+
+  /* serif accent — variable Fraunces tuned for display */
+  .serif {
+    font-family: 'Fraunces', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 350;
+    font-variation-settings: 'opsz' 144, 'SOFT' 30, 'WONK' 1;
+    letter-spacing: -0.015em;
+  }
+
+  /* ─── Ambient background — restrained, monochrome ───────── */
+  .ambient {
+    position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none;
+    background:
+      radial-gradient(900px 500px at 80% -10%, rgba(233, 200, 145, .08), transparent 60%),
+      radial-gradient(800px 600px at -10% 40%, rgba(233, 200, 145, .04), transparent 60%),
+      var(--bg);
+  }
+  .grain {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .35;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .9  0 0 0 0 .85  0 0 0 0 .75  0 0 0 .25 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay;
+  }
+
+  /* ─── Layout helpers ──────────────────────────────────────── */
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11.5px; letter-spacing: .18em;
+    text-transform: uppercase; color: var(--text-3);
+    font-weight: 500;
+  }
+  .eyebrow::before {
+    content: ''; width: 26px; height: 1px; background: var(--accent-2); display: inline-block;
+  }
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ─── Nav — quiet pill, top-center ──────────────────────── */
+  .nav {
+    position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 50;
+    display: flex; align-items: center; gap: 4px;
+    padding: 7px 8px 7px 18px;
+    background: rgba(20, 17, 13, .72);
+    backdrop-filter: saturate(140%) blur(16px);
+    -webkit-backdrop-filter: saturate(140%) blur(16px);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    box-shadow: 0 12px 32px rgba(0,0,0,.35);
+    transition: transform .4s var(--ease), opacity .4s var(--ease);
+  }
+  .nav.hidden { transform: translate(-50%, -130%); opacity: 0; }
+  .nav .brand {
+    font-family: 'Fraunces', serif; font-style: italic; font-weight: 400;
+    font-size: 17px; color: var(--accent); letter-spacing: -.02em;
+    padding-right: 14px; border-right: 1px solid var(--border);
+    margin-right: 4px; line-height: 1;
+  }
+  .nav a {
+    font-size: 13px; color: var(--text-2); padding: 8px 14px; border-radius: 999px;
+    transition: color .2s ease, background .2s ease;
+    font-weight: 450;
+  }
+  .nav a:hover { color: var(--text); background: var(--surface); }
+  .nav a.cta {
+    color: var(--bg); background: var(--text); font-weight: 500;
+    padding: 8px 16px;
+  }
+  .nav a.cta:hover { background: var(--accent); }
+  @media (max-width: 720px) {
+    .nav { left: 12px; right: 12px; transform: none; justify-content: space-between; padding-left: 14px; }
+    .nav.hidden { transform: translateY(-130%); }
+    .nav .links { display: none; }
+  }
+  .nav .links { display: flex; align-items: center; gap: 2px; }
+
+  /* ─── Hero ────────────────────────────────────────────────── */
+  .hero {
+    min-height: 100vh; min-height: 100svh; display: flex; align-items: center;
+    padding: 150px 0 130px;
+    position: relative;
+  }
+  .hero-inner { display: flex; flex-direction: column; gap: 38px; max-width: 920px; }
+
+  /* Hero avatar — prominent standalone portrait at top of hero */
+  .hero-id {
+    display: flex; flex-direction: column; align-items: flex-start;
+    gap: 22px;
+  }
+  .avatar {
+    width: 116px; height: 116px; border-radius: 50%;
+    overflow: hidden; flex-shrink: 0;
+    border: 1px solid var(--border-2);
+    box-shadow:
+      0 0 0 6px rgba(233, 200, 145, .07),
+      0 0 0 7px var(--border),
+      0 16px 36px rgba(0, 0, 0, .45);
+    position: relative;
+    transition: transform .4s var(--ease), box-shadow .4s ease;
+  }
+  @media (max-width: 720px) {
+    .avatar { width: 96px; height: 96px; }
+    .hero-id { gap: 18px; }
+  }
+  .avatar img {
+    width: 100%; height: 100%; object-fit: cover;
+    filter: saturate(.9) contrast(1.02) brightness(.98) sepia(.05);
+    transition: filter .4s ease, transform .6s var(--ease);
+  }
+  .avatar:hover {
+    transform: scale(1.03);
+    box-shadow:
+      0 0 0 6px rgba(233, 200, 145, .14),
+      0 0 0 7px var(--border-2),
+      0 20px 40px rgba(0, 0, 0, .55);
+  }
+  .avatar:hover img { filter: saturate(1) contrast(1) brightness(1) sepia(0); transform: scale(1.04); }
+
+  .availability {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 7px 16px 7px 12px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 999px; font-size: 13px; color: var(--text-2);
+    width: fit-content;
+    letter-spacing: -.005em;
+  }
+  .pulse {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: #8fc572; box-shadow: 0 0 0 0 rgba(143, 197, 114, .65);
+    animation: pulse 2.2s infinite;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(143, 197, 114, .55); }
+    70% { box-shadow: 0 0 0 9px rgba(143, 197, 114, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(143, 197, 114, 0); }
+  }
+
+  h1.title {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: clamp(54px, 9.6vw, 132px);
+    line-height: .92;
+    letter-spacing: -0.045em;
+    font-weight: 500;
+    color: var(--text);
+  }
+  h1.title .serif {
+    font-size: 1.04em;
+    color: var(--accent);
+    line-height: .9;
+  }
+  h1.title em.lc {
+    font-style: normal;
+    color: var(--text-2);
+    font-weight: 400;
+  }
+
+  .subline {
+    font-size: clamp(17px, 1.55vw, 20.5px);
+    color: var(--text-2); max-width: 640px;
+    line-height: 1.55; font-weight: 400;
+    letter-spacing: -0.005em;
+  }
+  .subline strong { color: var(--text); font-weight: 500; }
+  .subline .accent { color: var(--accent); font-weight: 500; }
+
+  .hero-meta {
+    display: flex; flex-wrap: wrap; gap: 30px 44px;
+    padding-top: 22px; border-top: 1px solid var(--hairline);
+    margin-top: 6px;
+  }
+  .meta-item .k {
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px;
+    letter-spacing: .18em; text-transform: uppercase; color: var(--text-3);
+    margin-bottom: 6px; font-weight: 500;
+  }
+  .meta-item .v { font-size: 15px; color: var(--text); font-weight: 450; }
+
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 22px; border-radius: 999px; font-size: 14px; font-weight: 500;
+    transition: transform .25s var(--ease), background .25s ease, border-color .25s ease, color .25s ease;
+    border: 1px solid transparent;
+    letter-spacing: -.005em;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.primary {
+    background: var(--text); color: var(--bg);
+  }
+  .btn.primary:hover { background: var(--accent); }
+  .btn.ghost {
+    background: var(--surface); color: var(--text); border-color: var(--border);
+  }
+  .btn.ghost:hover { background: var(--surface-2); border-color: var(--border-2); }
+  .btn .arrow { transition: transform .25s var(--ease); }
+  .btn:hover .arrow { transform: translate(3px, -3px); }
+
+  /* Scroll cue */
+  .scroll-cue {
+    position: absolute; left: 50%; bottom: 32px; transform: translateX(-50%);
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px;
+    letter-spacing: .25em; text-transform: uppercase; color: var(--text-3);
+    display: flex; flex-direction: column; align-items: center; gap: 12px;
+  }
+  .scroll-cue .line {
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, var(--text-3), transparent);
+    animation: drop 2.4s ease-in-out infinite;
+  }
+  @keyframes drop {
+    0% { transform: scaleY(0); transform-origin: top; }
+    50% { transform: scaleY(1); transform-origin: top; }
+    51% { transform: scaleY(1); transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+  }
+  @media (max-width: 720px) { .scroll-cue { display: none; } }
+
+  /* ─── Section base ────────────────────────────────────────── */
+  section { padding: 130px 0; position: relative; }
+  .section-head {
+    display: grid; grid-template-columns: 1.4fr 1fr;
+    gap: 40px; align-items: end;
+    margin-bottom: 64px;
+  }
+  @media (max-width: 800px) { .section-head { grid-template-columns: 1fr; gap: 24px; } }
+  .section-head h2 {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    font-weight: 500;
+    margin-top: 18px;
+    color: var(--text);
+  }
+  .section-head h2 .serif {
+    color: var(--accent);
+    font-size: 1.04em;
+  }
+  .section-head .right {
+    color: var(--text-2); max-width: 360px; font-size: 15.5px; line-height: 1.6;
+    padding-bottom: 12px;
+  }
+
+  /* ─── About — magazine spread: portrait | copy, stats below ─ */
+  .about-grid {
+    display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px;
+    align-items: start;
+  }
+  @media (max-width: 880px) { .about-grid { grid-template-columns: 1fr; gap: 36px; } }
+
+  .portrait-wrap {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    aspect-ratio: 4 / 5.6;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+    transition: transform .5s var(--ease), border-color .4s ease;
+  }
+  .portrait-wrap:hover { transform: translateY(-4px); border-color: var(--border-2); }
+  .portrait-wrap img {
+    width: 100%; height: 100%; object-fit: cover;
+    /* warm tone treatment to harmonize with palette */
+    filter: saturate(.78) contrast(1.04) brightness(.94) sepia(.12);
+    transition: filter .6s ease, transform .8s var(--ease);
+  }
+  .portrait-wrap:hover img {
+    filter: saturate(.92) contrast(1.04) brightness(.98) sepia(.06);
+    transform: scale(1.02);
+  }
+  .portrait-wrap::after {
+    content: '';
+    position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, transparent 55%, rgba(14, 12, 9, .6) 100%);
+  }
+  .portrait-caption {
+    position: absolute; left: 18px; right: 18px; bottom: 16px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px;
+    letter-spacing: .15em; text-transform: uppercase;
+    color: var(--text);
+    z-index: 2;
+  }
+  .portrait-caption .l { color: var(--accent); }
+  .portrait-caption .r { color: rgba(242, 234, 217, .7); }
+
+  .about-text-col { display: flex; flex-direction: column; gap: 32px; }
+  .about-copy p {
+    font-size: 19px; color: var(--text); line-height: 1.65; margin-bottom: 20px;
+    letter-spacing: -.005em;
+    font-weight: 400;
+  }
+  .about-copy p:last-child { color: var(--text-2); font-size: 16.5px; margin-bottom: 0; }
+  .about-copy em.h {
+    font-family: 'Fraunces', serif; font-style: italic; font-weight: 350;
+    color: var(--accent);
+    font-variation-settings: 'opsz' 96, 'SOFT' 30;
+  }
+
+  .stats {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    align-content: start;
+  }
+  @media (max-width: 540px) { .stats { grid-template-columns: 1fr 1fr; } }
+  .stat {
+    padding: 26px 22px; border-radius: var(--radius);
+    background: var(--surface); border: 1px solid var(--border);
+    transition: transform .4s var(--ease), border-color .4s ease, background .4s ease;
+  }
+  .stat:hover { transform: translateY(-4px); border-color: var(--border-2); background: var(--surface-2); }
+  .stat .num {
+    font-family: 'Fraunces', serif; font-style: italic; font-weight: 350;
+    font-variation-settings: 'opsz' 96, 'SOFT' 50;
+    font-size: 44px; letter-spacing: -.03em;
+    color: var(--accent);
+    margin-bottom: 6px; line-height: 1;
+  }
+  .stat .lbl { font-size: 13px; color: var(--text-2); line-height: 1.5; letter-spacing: -.005em; }
+
+  /* ─── Experience timeline ─────────────────────────────────── */
+  .timeline { display: flex; flex-direction: column; gap: 14px; }
+  .role {
+    display: grid; grid-template-columns: 220px 1fr; gap: 36px;
+    padding: 32px; border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    transition: border-color .4s ease, transform .4s var(--ease), background .4s ease;
+    position: relative; overflow: hidden;
+  }
+  .role:hover { border-color: var(--border-2); transform: translateY(-2px); background: var(--surface-2); }
+  @media (max-width: 760px) { .role { grid-template-columns: 1fr; gap: 14px; padding: 26px; } }
+  .role .when {
+    font-family: 'JetBrains Mono', monospace; font-size: 12px;
+    color: var(--text-2); letter-spacing: .04em;
+    padding-top: 4px;
+  }
+  .role .head {
+    display: flex; flex-direction: column; gap: 6px;
+    margin-bottom: 18px;
+  }
+  .role h3 {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 23px; font-weight: 500; letter-spacing: -.018em;
+    color: var(--text);
+  }
+  .role .org {
+    font-size: 14px; color: var(--text-2);
+    display: inline-flex; align-items: center; gap: 10px;
+    letter-spacing: -.005em;
+  }
+  .role .org .dot {
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--accent);
+  }
+  .role ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .role ul li {
+    color: var(--text-2); font-size: 15px; line-height: 1.6;
+    padding-left: 22px; position: relative;
+    letter-spacing: -.005em;
+  }
+  .role ul li::before {
+    content: ''; position: absolute; left: 0; top: 12px;
+    width: 10px; height: 1px; background: var(--accent-2); opacity: .7;
+  }
+  .role ul li strong { color: var(--text); font-weight: 500; }
+  .role ul li a { color: var(--accent); border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+
+  /* ─── Projects ────────────────────────────────────────────── */
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 860px) { .projects { grid-template-columns: 1fr; } }
+  .project {
+    grid-column: span 1; padding: 30px; border-radius: var(--radius-lg);
+    border: 1px solid var(--border); background: var(--surface);
+    position: relative; overflow: hidden;
+    transition: border-color .4s ease, transform .4s var(--ease), background .4s ease;
+    display: flex; flex-direction: column; gap: 16px;
+  }
+  .project:hover { transform: translateY(-4px); border-color: var(--border-2); background: var(--surface-2); }
+
+  /* Project thumbnail at top */
+  .project-thumb {
+    aspect-ratio: 16 / 10;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--bg-soft);
+    margin: -8px -8px 6px;
+    position: relative;
+  }
+  .project-thumb img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform .8s var(--ease), filter .5s ease;
+    filter: saturate(.92) brightness(.97);
+    display: block;
+  }
+  .project:hover .project-thumb img {
+    transform: scale(1.04);
+    filter: saturate(1.02) brightness(1);
+  }
+  .project-thumb::after {
+    content: '';
+    position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, transparent 70%, rgba(14,12,9,.4) 100%);
+  }
+
+  /* Feature card — 2-column with portrait phone screenshot */
+  .project.feature {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  @media (max-width: 860px) {
+    .project.feature {
+      grid-column: span 1;
+      grid-template-columns: 1fr;
+    }
+  }
+  .feature-visual {
+    background:
+      radial-gradient(800px 500px at 50% 20%, rgba(233, 200, 145, .08), transparent 60%),
+      linear-gradient(140deg, #1a160f 0%, #14110d 100%);
+    padding: 56px 40px 0;
+    display: flex; align-items: end; justify-content: center;
+    position: relative; overflow: hidden;
+    border-right: 1px solid var(--border);
+    min-height: 480px;
+  }
+  @media (max-width: 860px) { .feature-visual { border-right: 0; border-bottom: 1px solid var(--border); padding: 50px 30px 0; min-height: 420px; } }
+  .feature-visual::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(233,200,145,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(233,200,145,.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+    mask-image: radial-gradient(circle at 50% 50%, #000 30%, transparent 80%);
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 30%, transparent 80%);
+    pointer-events: none;
+  }
+  .phone-mock {
+    position: relative;
+    max-width: 280px;
+    width: 100%;
+    border-radius: 36px;
+    overflow: hidden;
+    border: 1px solid rgba(233, 200, 145, .18);
+    box-shadow:
+      0 0 0 1px rgba(255,255,255,.04) inset,
+      0 30px 80px rgba(0,0,0,.6),
+      0 12px 24px rgba(0,0,0,.4);
+    transition: transform .6s var(--ease);
+    z-index: 1;
+  }
+  .project.feature:hover .phone-mock { transform: translateY(-8px) rotate(-1deg); }
+  .phone-mock img { width: 100%; height: auto; display: block; }
+  .feature-content {
+    padding: 36px 36px 32px;
+    display: flex; flex-direction: column; gap: 16px;
+  }
+  @media (max-width: 860px) { .feature-content { padding: 30px; } }
+  .project .head {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .project .icon {
+    width: 42px; height: 42px; border-radius: 11px;
+    display: grid; place-items: center;
+    background: var(--surface-2); border: 1px solid var(--border);
+    color: var(--accent);
+  }
+  .project .badge {
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px;
+    padding: 5px 11px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent);
+    border: 1px solid rgba(233, 200, 145, .2);
+    letter-spacing: .08em; text-transform: uppercase;
+    font-weight: 500;
+  }
+  .project .badge.live {
+    background: rgba(143, 197, 114, .1); color: #a3d186;
+    border-color: rgba(143, 197, 114, .22);
+  }
+  .project h3 {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 25px; font-weight: 500; letter-spacing: -.022em;
+    color: var(--text);
+  }
+  .project h3 .serif { color: var(--accent); }
+  .project p {
+    color: var(--text-2); font-size: 15.5px; line-height: 1.6;
+    letter-spacing: -.005em;
+  }
+  .project .metrics {
+    display: flex; flex-wrap: wrap; gap: 24px; margin-top: auto;
+    padding-top: 18px; border-top: 1px solid var(--hairline);
+    align-items: center;
+  }
+  /* Compact / minor card without thumbnail */
+  .project.minor { padding: 28px; }
+  .project.minor .head { margin-bottom: 4px; }
+  .project .metric .n {
+    font-family: 'Fraunces', serif; font-style: italic; font-weight: 350;
+    font-variation-settings: 'opsz' 72, 'SOFT' 50;
+    font-size: 26px; letter-spacing: -.02em;
+    color: var(--accent); line-height: 1;
+  }
+  .project .metric .l {
+    font-size: 12px; color: var(--text-3); margin-top: 4px;
+    letter-spacing: -.005em;
+  }
+  .project .stack {
+    display: flex; flex-wrap: wrap; gap: 6px;
+  }
+  .project .stack span {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    padding: 5px 10px; border-radius: 6px;
+    background: var(--surface-2); border: 1px solid var(--border);
+    color: var(--text-2);
+    letter-spacing: -.01em;
+  }
+  .project .link {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--accent); font-size: 14px; font-weight: 500;
+    margin-left: auto;
+    border-bottom: 1px solid transparent;
+    transition: border-color .25s ease;
+    letter-spacing: -.005em;
+  }
+  .project .link:hover { border-color: currentColor; }
+
+  /* ─── Skills ──────────────────────────────────────────────── */
+  .skills {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+  }
+  @media (max-width: 900px) { .skills { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .skills { grid-template-columns: 1fr; } }
+  .skill-card {
+    padding: 28px 24px; border-radius: var(--radius);
+    border: 1px solid var(--border); background: var(--surface);
+    transition: transform .4s var(--ease), border-color .4s ease, background .4s ease;
+  }
+  .skill-card:hover { transform: translateY(-4px); border-color: var(--border-2); background: var(--surface-2); }
+  .skill-card .ico {
+    width: 34px; height: 34px; border-radius: 9px;
+    display: grid; place-items: center; margin-bottom: 16px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid rgba(233, 200, 145, .18);
+  }
+  .skill-card h4 {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 15px; font-weight: 500; margin-bottom: 14px;
+    letter-spacing: -.012em; color: var(--text);
+  }
+  .skill-card ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+  .skill-card li {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    padding: 4px 10px; border-radius: 6px;
+    background: var(--bg-soft); border: 1px solid var(--border);
+    color: var(--text-2);
+    letter-spacing: -.01em;
+  }
+
+  /* ─── Awards ──────────────────────────────────────────────── */
+  .awards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (max-width: 860px) { .awards { grid-template-columns: 1fr; } }
+  .award {
+    padding: 26px 24px; border-radius: var(--radius);
+    border: 1px solid var(--border); background: var(--surface);
+    display: flex; gap: 16px; align-items: start;
+    transition: border-color .4s ease, transform .4s var(--ease), background .4s ease;
+  }
+  .award:hover { border-color: var(--border-2); transform: translateY(-3px); background: var(--surface-2); }
+  .award .ico {
+    width: 34px; height: 34px; border-radius: 9px; flex-shrink: 0;
+    display: grid; place-items: center;
+    background: var(--accent-soft); color: var(--accent);
+    border: 1px solid rgba(233, 200, 145, .18);
+  }
+  .award h4 {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 15px; font-weight: 500; margin-bottom: 6px;
+    letter-spacing: -.012em; color: var(--text);
+  }
+  .award p {
+    color: var(--text-2); font-size: 13.5px; line-height: 1.55;
+    letter-spacing: -.005em;
+  }
+
+  /* ─── Contact ─────────────────────────────────────────────── */
+  .contact {
+    text-align: center; padding: 110px 32px;
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border);
+    background:
+      radial-gradient(700px 320px at 50% 0%, var(--accent-soft), transparent 70%),
+      var(--surface);
+    position: relative; overflow: hidden;
+  }
+  .contact .eyebrow { justify-content: center; }
+  .contact h2 {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: clamp(40px, 6vw, 84px);
+    line-height: 1.0; letter-spacing: -0.04em; font-weight: 500;
+    margin: 22px 0 24px;
+    color: var(--text);
+  }
+  .contact h2 .serif { color: var(--accent); font-size: 1.04em; }
+  .contact p {
+    color: var(--text-2); font-size: 17px; max-width: 540px;
+    margin: 0 auto 36px; line-height: 1.6; letter-spacing: -.005em;
+  }
+  .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+  /* ─── Footer ─────────────────────────────────────────────── */
+  footer {
+    padding: 36px 0 48px; margin-top: 80px;
+    border-top: 1px solid var(--hairline);
+    display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between;
+    color: var(--text-3); font-size: 13px;
+    letter-spacing: -.005em;
+  }
+  footer .links { display: flex; gap: 22px; }
+  footer .links a { transition: color .2s ease; }
+  footer .links a:hover { color: var(--text); }
+
+  /* ─── Subtle scroll-progress at top ──────────────────────── */
+  .progress {
+    position: fixed; top: 0; left: 0; height: 2px; width: 0%;
+    background: linear-gradient(90deg, transparent, var(--accent));
+    z-index: 100; transition: width .1s linear;
+  }
+
+  svg { display: block; }
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+
+<!-- ───── Nav ───── -->
+<nav class="nav" id="nav" aria-label="Primary">
+  <span class="brand">m.</span>
+  <div class="links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Work</a>
+    <a href="#skills">Skills</a>
+  </div>
+  <a href="#contact" class="cta">Get in touch →</a>
+</nav>
+
+<main class="wrap">
+
+  <!-- ───── Hero ───── -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="reveal hero-id">
+        <a class="avatar" href="#about" aria-label="Manh Duc Phung — view about section">
+          <img src="manh-avatar.jpg" alt="Portrait of Manh Duc Phung" width="116" height="116" />
+        </a>
+        <div class="availability">
+          <span class="pulse"></span>
+          Open to SWE internships · Summer 2026
+        </div>
+      </div>
+
+      <h1 class="title reveal">
+        Manh Duc <span class="serif">Phung</span><br/>
+        <em class="lc">Engineer who</em> <span class="serif">ships</span>.
+      </h1>
+
+      <p class="subline reveal">
+        I build <strong>high-performance, user-centric apps</strong> across iOS, Flutter, and the web — and take them all the way to real users. <span class="accent">5K+ downloads</span>, <span class="accent">$12K+ revenue</span>, a <span class="accent">1st-place hackathon</span>, and a nonprofit product live in the App Store review queue.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a class="btn primary" href="#projects">
+          See selected work
+          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <a class="btn ghost" href="mailto:phungducmanh18072005@gmail.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+          Get in touch
+        </a>
+        <a class="btn ghost" href="Resume.pdf" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" x2="12" y1="18" y2="12"/><polyline points="9 15 12 12 15 15"/></svg>
+          Resume
+        </a>
+      </div>
+
+      <div class="hero-meta reveal">
+        <div class="meta-item">
+          <div class="k">Currently</div>
+          <div class="v">Software Engineer · Vajra Lotus</div>
+        </div>
+        <div class="meta-item">
+          <div class="k">Studying</div>
+          <div class="v">CS · Ole Miss · 4.00 GPA</div>
+        </div>
+        <div class="meta-item">
+          <div class="k">Based in</div>
+          <div class="v">Hayward, California</div>
+        </div>
+        <div class="meta-item">
+          <div class="k">Stack</div>
+          <div class="v">Swift · Flutter · Python</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><span class="line"></span></div>
+  </section>
+
+  <!-- ───── About ───── -->
+  <section id="about">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">01 — About</span>
+        <h2>
+          A builder who treats <span class="serif">shipping</span><br/>as the only proof that works.
+        </h2>
+      </div>
+      <p class="right">
+        Computer Science student at the University of Mississippi, currently engineering for a global nonprofit and shipping production iOS apps on the App Store.
+      </p>
+    </div>
+
+    <div class="about-grid">
+      <figure class="portrait-wrap reveal">
+        <img src="manh-portrait.jpg" alt="Manh Duc Phung in front of Weir Hall, University of Mississippi" loading="lazy" />
+        <figcaption class="portrait-caption">
+          <span class="l">Oxford, MS</span>
+          <span class="r">Ole Miss · 2026</span>
+        </figcaption>
+      </figure>
+
+      <div class="about-text-col">
+        <div class="about-copy reveal">
+          <p>
+            I'm a Computer Science student at <em class="h">Ole Miss (4.00 GPA)</em> with a builder's instinct — I learn by shipping. Over the past two years, I've taken iOS apps from a Swift file to <em class="h">5,000+ paying users</em>, designed a Flutter + Supabase architecture for a nonprofit serving a global audience, and led a team to first place at the Ole Miss Hackathon.
+          </p>
+          <p>
+            What I care about: writing software that <em class="h">actually reaches people</em>, owning the full stack from data pipeline to UI, and moving fast without breaking the things that matter — performance, clarity, and the user's trust.
+          </p>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat"><div class="num">5K+</div><div class="lbl">Downloads on the App Store</div></div>
+          <div class="stat"><div class="num">$12K+</div><div class="lbl">Revenue from shipped apps</div></div>
+          <div class="stat"><div class="num">4.00</div><div class="lbl">GPA at Ole Miss</div></div>
+          <div class="stat"><div class="num">1st</div><div class="lbl">Place — Ole Miss Hackathon</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── Experience ───── -->
+  <section id="experience">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">02 — Experience</span>
+        <h2>
+          Where I've <span class="serif">shipped</span>.
+        </h2>
+      </div>
+      <p class="right">
+        From solo iOS development to leading product engineering for a nonprofit — every role has ended with something live in users' hands.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <article class="role reveal">
+        <div class="when">2026 — Present</div>
+        <div>
+          <div class="head">
+            <h3>Software Engineer & Project Director</h3>
+            <span class="org"><span class="dot"></span>Vajra Lotus Foundation · Nonprofit · Global</span>
+          </div>
+          <ul>
+            <li>Led end-to-end development of a <strong>cross-platform Flutter app</strong> for a nonprofit serving global users.</li>
+            <li>Designed the <strong>data pipeline (Excel → JSON → app)</strong> to handle large-scale calendar data efficiently.</li>
+            <li>Architected the backend on <strong>Supabase + cloud storage</strong> for scalability and low operational cost.</li>
+            <li>Coordinated a cross-functional product team and delivered a production-ready release — <strong>currently under App Store review</strong>, with the live web build at <a href="https://nyingmapa-real.web.app/" target="_blank" rel="noopener">nyingmapa-real.web.app</a>.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role reveal">
+        <div class="when">May 2024 — Aug 2025</div>
+        <div>
+          <div class="head">
+            <h3>iOS Developer Intern</h3>
+            <span class="org"><span class="dot"></span>Soosky LLC</span>
+          </div>
+          <ul>
+            <li>Designed and developed iOS applications <strong>end-to-end</strong> using Swift and UIKit.</li>
+            <li>Built <strong>Antique Identifier</strong> — reaching <strong>5,000+ downloads</strong> and generating <strong>$12,000+ in revenue</strong>.</li>
+            <li>Implemented <strong>subscription-based monetization</strong> with StoreKit in-app purchases.</li>
+            <li>Shipped <strong>Heat Sensor Camera</strong> with real-time image processing.</li>
+            <li>Integrated <strong>REST APIs and AI services</strong> to power data-driven features.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ───── Projects ───── -->
+  <section id="projects">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">03 — Selected Work</span>
+        <h2>
+          Things I've put<br/>into the <span class="serif">world</span>.
+        </h2>
+      </div>
+      <p class="right">
+        A mix of products, hackathons, and personal builds. Each one taught me something I now use every day.
+      </p>
+    </div>
+
+    <div class="projects">
+
+      <!-- Feature: Vajra Lotus — 2-col with phone screenshot -->
+      <article class="project feature reveal">
+        <div class="feature-visual">
+          <div class="phone-mock">
+            <img src="proj-vajra.jpg" alt="Vajra Lotus Nyingmapa Calendar app — iPhone screenshot showing Buddha image, Tibetan date, and June 2026 calendar grid" loading="lazy" />
+          </div>
+        </div>
+        <div class="feature-content">
+          <div class="head">
+            <div class="icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <span class="badge live">● Live · Web build</span>
+          </div>
+          <h3>Vajra Lotus — <span class="serif">global nonprofit</span> app</h3>
+          <p>
+            A cross-platform Flutter app for a global Buddhist nonprofit, with a custom Excel → JSON pipeline feeding large-scale calendar data into a Supabase-backed system. iOS build is in App Store review; web is live.
+          </p>
+          <div class="stack">
+            <span>Flutter</span><span>Riverpod</span><span>Supabase</span><span>Dart</span><span>Cloud Storage</span>
+          </div>
+          <div class="metrics">
+            <div class="metric"><div class="n">Global</div><div class="l">Audience scale</div></div>
+            <div class="metric"><div class="n">E2E</div><div class="l">Pipeline · backend · UI</div></div>
+            <div class="metric"><div class="n">Live</div><div class="l">Production web release</div></div>
+            <a class="link" href="https://nyingmapa-real.web.app/" target="_blank" rel="noopener">
+              Visit live app
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-thumb">
+          <img src="proj-antique.jpg" alt="Antique Identifier App Store page showing app icon, ratings, and four marketing screenshots of the app in use" loading="lazy" />
+        </div>
+        <div class="head">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m21 15-5-5L5 21"/><circle cx="12" cy="8" r="2"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+          </div>
+          <span class="badge live">● On the App Store</span>
+        </div>
+        <h3>Antique Identifier</h3>
+        <p>
+          Identify antiques from a photo using on-device camera input and AI image classification, with subscription-based monetization. Shipped solo to the App Store.
+        </p>
+        <div class="stack">
+          <span>Swift</span><span>UIKit</span><span>StoreKit</span><span>REST</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="n">5K+</div><div class="l">Downloads</div></div>
+          <div class="metric"><div class="n">$12K+</div><div class="l">Revenue</div></div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-thumb">
+          <img src="proj-hackathon.jpg" alt="Hero Builder hackathon project — Your Perfect Match result page showing Incredible Ghost character with stats" loading="lazy" />
+        </div>
+        <div class="head">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <span class="badge">1st Place · Hackathon</span>
+        </div>
+        <h3>Hero Builder — <span class="serif">Ole Miss</span> Hackathon</h3>
+        <p>
+          A web app that profiles you through a 16-question quiz then matches you to a hero from a custom database — with personality breakdown, comparison charts, and saved collections. Led a team to first place out of 10+ teams in 24 hours.
+        </p>
+        <div class="stack">
+          <span>JavaScript</span><span>Web</span><span>Search & Filter</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="n">24h</div><div class="l">Time-to-ship</div></div>
+          <div class="metric"><div class="n">#1</div><div class="l">of 10+ teams</div></div>
+          <div class="metric"><div class="n">16</div><div class="l">Question quiz engine</div></div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-thumb">
+          <img src="proj-heat.jpg" alt="Heat Sensor Camera App Store page showing thermal and night-vision filter screenshots" loading="lazy" />
+        </div>
+        <div class="head">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L4 14.5 9.5 20h5L20 14.5z"/><path d="M12 8v4"/><circle cx="12" cy="16" r=".5" fill="currentColor"/></svg>
+          </div>
+          <span class="badge live">● On the App Store</span>
+        </div>
+        <h3>Heat Sensor Camera</h3>
+        <p>
+          An iOS app that performs real-time image processing on the camera feed to visualize thermal-style overlays and night-vision effects — built end-to-end during my Soosky internship.
+        </p>
+        <div class="stack">
+          <span>Swift</span><span>UIKit</span><span>Image Processing</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="n">Real-time</div><div class="l">Camera processing</div></div>
+          <div class="metric"><div class="n">Native</div><div class="l">UIKit · Swift</div></div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-thumb">
+          <img src="proj-translator.jpg" alt="AI Translator iPhone app — Basic/Advanced tabs, language detection, Vietnamese to English translation interface" loading="lazy" />
+        </div>
+        <div class="head">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14"/><path d="m4 16 4-8"/><path d="M14 8h7v8"/><path d="M21 16h-7"/></svg>
+          </div>
+          <span class="badge">AI · Personal</span>
+        </div>
+        <h3>AI Translator — <span class="serif">7-in-1</span> toolkit</h3>
+        <p>
+          A personal iOS app powered by OpenAI bundling seven AI text tools — translation, summarization, paraphrasing, synonym lookup, sentence rephrasing, and more — with Basic and Advanced modes, presets for single-word, paragraph, and specialized text, and automatic source-language detection.
+        </p>
+        <div class="stack">
+          <span>Swift</span><span>OpenAI API</span><span>iOS</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="n">7-in-1</div><div class="l">AI text tools in one app</div></div>
+          <div class="metric"><div class="n">Auto</div><div class="l">Language detection</div></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ───── Skills ───── -->
+  <section id="skills">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">04 — Toolbox</span>
+        <h2>
+          What I reach for, <span class="serif">daily</span>.
+        </h2>
+      </div>
+      <p class="right">
+        I'm pragmatic about tools — pick the one that ships the right thing fastest, then learn it deeply.
+      </p>
+    </div>
+
+    <div class="skills">
+      <div class="skill-card reveal">
+        <div class="ico">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h4>Languages</h4>
+        <ul>
+          <li>Swift</li><li>Dart</li><li>Python</li><li>JavaScript</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <div class="ico">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        </div>
+        <h4>Mobile</h4>
+        <ul>
+          <li>iOS</li><li>UIKit</li><li>Flutter</li><li>Riverpod</li><li>StoreKit</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <div class="ico">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+        </div>
+        <h4>Backend & Data</h4>
+        <ul>
+          <li>REST</li><li>JSON</li><li>Supabase</li><li>Firebase</li><li>MySQL</li><li>AWS</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <div class="ico">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19 12h2"/><path d="M3 12h2"/><path d="M12 19v2"/><path d="M12 3v2"/><path d="m17 17 1.4 1.4"/><path d="m5.6 5.6 1.4 1.4"/><path d="m17 7 1.4-1.4"/><path d="m5.6 18.4 1.4-1.4"/></svg>
+        </div>
+        <h4>Tools & Cloud</h4>
+        <ul>
+          <li>Git</li><li>GitHub</li><li>Xcode</li><li>VS Code</li><li>App Store Connect</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── Education & Awards ───── -->
+  <section id="education">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">05 — Education & Honors</span>
+        <h2>
+          The <span class="serif">paper trail</span>.
+        </h2>
+      </div>
+      <p class="right">
+        Two universities, one continent change, and a habit of finishing in the top of the class.
+      </p>
+    </div>
+
+    <div class="timeline" style="margin-bottom:32px">
+      <article class="role reveal">
+        <div class="when">Expected May 2027</div>
+        <div>
+          <div class="head">
+            <h3>B.S. Computer Science</h3>
+            <span class="org"><span class="dot"></span>University of Mississippi · Ole Miss</span>
+          </div>
+          <ul><li><strong>GPA: 4.00 / 4.00</strong> — currently maintaining a perfect academic record alongside full-time engineering work.</li></ul>
+        </div>
+      </article>
+      <article class="role reveal">
+        <div class="when">2023 — 2025</div>
+        <div>
+          <div class="head">
+            <h3>Hanoi University of Civil Engineering</h3>
+            <span class="org"><span class="dot"></span>Excellent Student Program candidate · Top 11</span>
+          </div>
+          <ul><li>Selected into the <strong>Excellent Student Program</strong> (Top 11) before transferring to Ole Miss to focus on Computer Science.</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="awards">
+      <div class="award reveal">
+        <div class="ico">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="m9 14-2 8 5-3 5 3-2-8"/></svg>
+        </div>
+        <div>
+          <h4>Academic Encouragement Scholarship</h4>
+          <p>HUCE — for sustained academic excellence.</p>
+        </div>
+      </div>
+      <div class="award reveal">
+        <div class="ico">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+        </div>
+        <div>
+          <h4>Do Quoc Sam Scholarship</h4>
+          <p>Top 13 students recognized for academic merit.</p>
+        </div>
+      </div>
+      <div class="award reveal">
+        <div class="ico">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <div>
+          <h4>Excellent Student Program (CSC)</h4>
+          <p>Top 11 — selective program for high achievers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── Contact ───── -->
+  <section id="contact">
+    <div class="contact reveal">
+      <span class="eyebrow">06 — Get in touch</span>
+      <h2>
+        Let's build<br/>something <span class="serif">real</span>.
+      </h2>
+      <p>
+        I'm open to Software Engineering internships and collaborations. Email is fastest — I reply within a day.
+      </p>
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:phungducmanh18072005@gmail.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+          phungducmanh18072005@gmail.com
+        </a>
+        <a class="btn ghost" href="https://github.com/dukmank" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.05c-3.2.7-3.87-1.36-3.87-1.36-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
+          github.com/dukmank
+        </a>
+        <a class="btn ghost" href="https://linkedin.com/in/duc-manh" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          linkedin.com/in/duc-manh
+        </a>
+      </div>
+    </div>
+
+    <footer>
+      <span>© 2026 Manh Duc Phung — designed & built from scratch.</span>
+      <div class="links">
+        <a href="#top">Back to top ↑</a>
+        <a href="Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </footer>
+  </section>
+
+</main>
+
+<script>
+  /* ── Reveal-on-scroll ── */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (Math.min(i, 6) * 70) + 'ms';
+    io.observe(el);
+  });
+
+  /* ── Hide nav on scroll-down, show on scroll-up ── */
+  const nav = document.getElementById('nav');
+  const progress = document.getElementById('progress');
+  let lastY = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y < 80) nav.classList.remove('hidden');
+    else if (y > lastY + 6) nav.classList.add('hidden');
+    else if (y < lastY - 6) nav.classList.remove('hidden');
+    lastY = y;
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    progress.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+  }, { passive: true });
+
+  /* ── Subtle hero parallax (desktop only) ── */
+  const title = document.querySelector('h1.title');
+  if (title && matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.addEventListener('mousemove', (e) => {
+      const cx = (e.clientX / window.innerWidth) - 0.5;
+      const cy = (e.clientY / window.innerHeight) - 0.5;
+      title.style.transform = `translate3d(${cx * -5}px, ${cy * -3}px, 0)`;
+    });
+  }
+</script>
+</body>
+</html>
